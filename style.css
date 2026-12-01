@@ -105,10 +105,16 @@ body {
   text-decoration: none;
   padding: 0.3rem 0;
 }
-.brand svg {
-  width: 2rem;
+.brand img {
+  width: auto;
   height: 2rem;
   flex: none;
+}
+.hero-logo {
+  display: block;
+  max-width: 60%;
+  height: auto;
+  margin: 0 0 1.25rem;
 }
 .site-header nav ul {
   list-style: none;
